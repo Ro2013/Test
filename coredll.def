@@ -1,0 +1,12 @@
+LIBRARY COREDLL
+
+EXPORTS
+    RegCreateKeyExW
+    RegSetValueExW
+    RegCloseKey
+    ActivateDeviceEx
+    DeactivateDevice
+    CreateFileW
+    DeviceIoControl
+    CloseHandle
+    MessageBoxW
